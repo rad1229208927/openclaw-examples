@@ -1,0 +1,14 @@
+{
+  "name": "actionflow-example",
+  "version": "1.0.0",
+  "description": "ActionFlow 示例项目 - 展示如何使用 ActionFlow 配置 CI/CD",
+  "scripts": {
+    "start": "echo 'App started'",
+    "test": "echo 'Tests passed'",
+    "build": "echo 'Build completed'",
+    "deploy": "echo 'Deployed to production'"
+  },
+  "keywords": ["example", "actionflow", "ci-cd", "github-actions"],
+  "author": "OpenClaw",
+  "license": "MIT"
+}

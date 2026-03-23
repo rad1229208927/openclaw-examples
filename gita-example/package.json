@@ -1,0 +1,15 @@
+{
+  "name": "gita-example-project",
+  "version": "1.0.0",
+  "description": "GitAI 示例项目 - 展示如何使用 GitAI 进行开发",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "build": "echo 'Build completed'"
+  },
+  "keywords": ["example", "gita", "demo"],
+  "author": "OpenClaw",
+  "license": "MIT"
+}
